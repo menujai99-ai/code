@@ -949,3 +949,8 @@
 {"t":1797125814397,"h":"24h","target":1797212214397,"price":47816.55,"actual":47375.978785975,"in50":true,"in80":true,"in95":true,"called":false,"hit":false}
 {"t":1797174220606,"h":"1h","target":1797177820606,"price":47955.8,"actual":47849.078562238894,"in50":true,"in80":true,"in95":true,"called":true,"hit":true}
 {"t":1797174220606,"h":"4h","target":1797188620606,"price":47955.8,"actual":47982.71912472222,"in50":true,"in80":true,"in95":true,"called":true,"hit":false}
+{"t":1796634033965,"h":"7d","target":1797238833965,"price":48494.59,"actual":47042.25929052778,"in50":true,"in80":true,"in95":true,"called":false,"hit":false}
+{"t":1796684194029,"h":"7d","target":1797288994029,"price":47723.24,"actual":45395.21803710834,"in50":true,"in80":true,"in95":true,"called":false,"hit":false}
+{"t":1797174220606,"h":"24h","target":1797260620606,"price":47955.8,"actual":46685.664405111114,"in50":false,"in80":true,"in95":true,"called":false,"hit":false}
+{"t":1797226923569,"h":"1h","target":1797230523569,"price":47324.31,"actual":47470.73566032222,"in50":false,"in80":true,"in95":true,"called":true,"hit":true}
+{"t":1797226923569,"h":"4h","target":1797241323569,"price":47324.31,"actual":46911.73488526111,"in50":false,"in80":true,"in95":true,"called":true,"hit":true}
