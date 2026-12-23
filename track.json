@@ -1,33 +1,33 @@
 {
- "updatedAt": 1797972770174,
+ "updatedAt": 1797989232198,
  "since": 1791724121236,
  "horizons": {
   "1h": {
-   "count": 272,
+   "count": 273,
    "in50": 148,
    "in80": 222,
    "in95": 260,
-   "called": 177,
+   "called": 178,
    "hits": 90,
-   "ups": 132
+   "ups": 133
   },
   "4h": {
-   "count": 272,
+   "count": 273,
    "in50": 119,
    "in80": 200,
-   "in95": 257,
-   "called": 92,
+   "in95": 258,
+   "called": 93,
    "hits": 46,
-   "ups": 144
+   "ups": 145
   },
   "24h": {
-   "count": 269,
+   "count": 270,
    "in50": 139,
    "in80": 206,
    "in95": 245,
    "called": 117,
    "hits": 52,
-   "ups": 121
+   "ups": 122
   },
   "7d": {
    "count": 244,
